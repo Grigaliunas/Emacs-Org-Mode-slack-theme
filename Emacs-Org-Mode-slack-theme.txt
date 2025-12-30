@@ -1,0 +1,21 @@
+Emacs Org Mode — Slack theme (legacy codes)
+
+8-value (sidebar) code:
+#1c1c1c,#282828,#7cb8bb,#1c1c1c,#343434,#d0d0d0,#6fb86f,#cc9393
+
+10-value (sidebar + top nav) code:
+#1c1c1c,#282828,#7cb8bb,#1c1c1c,#343434,#d0d0d0,#6fb86f,#cc9393,#383838,#7cb8bb
+
+Order (8-value):
+- Column BG: #1c1c1c
+- Menu BG Hover: #282828
+- Active Item: #7cb8bb
+- Active Item Text: #1c1c1c
+- Hover Item: #343434
+- Text Color: #d0d0d0
+- Active Presence: #6fb86f
+- Mention Badge: #cc9393
+
+Extra (10-value):
+- Top Nav BG: #383838
+- Top Nav Text: #7cb8bb

@@ -1,0 +1,27 @@
+{
+  "name": "Emacs Org Mode",
+  "legacy_8": {
+    "Column BG": "#1c1c1c",
+    "Menu BG Hover": "#282828",
+    "Active Item": "#7cb8bb",
+    "Active Item Text": "#1c1c1c",
+    "Hover Item": "#343434",
+    "Text Color": "#d0d0d0",
+    "Active Presence": "#6fb86f",
+    "Mention Badge": "#cc9393"
+  },
+  "legacy_10": {
+    "Column BG": "#1c1c1c",
+    "Menu BG Hover": "#282828",
+    "Active Item": "#7cb8bb",
+    "Active Item Text": "#1c1c1c",
+    "Hover Item": "#343434",
+    "Text Color": "#d0d0d0",
+    "Active Presence": "#6fb86f",
+    "Mention Badge": "#cc9393",
+    "Top Nav BG": "#383838",
+    "Top Nav Text": "#7cb8bb"
+  },
+  "legacy_8_code": "#1c1c1c,#282828,#7cb8bb,#1c1c1c,#343434,#d0d0d0,#6fb86f,#cc9393",
+  "legacy_10_code": "#1c1c1c,#282828,#7cb8bb,#1c1c1c,#343434,#d0d0d0,#6fb86f,#cc9393,#383838,#7cb8bb"
+}
